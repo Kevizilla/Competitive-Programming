@@ -7,4 +7,13 @@
 // URL: https://codeforces.com/contest/1539/submission/1539
 // Solved on: 2026-12-14T11:20:25.992Z
 
-// source not captured automatically - open the submission page and copy it manually
+n, q = map(int, input().split())
+s = input()
+
+prefix = [0]
+for i in s:
+    prefix.append(prefix[-1] + (ord(i) - 96))
+
+for _ in range(q):
+    l, r = map(int, input().split())
+    print(prefix[r] - prefix[l - 1])
