@@ -7,4 +7,17 @@
 // URL: https://codeforces.com/contest/313/submission/313
 // Solved on: 2026-12-14T19:32:43.547Z
 
-// source not captured automatically - open the submission page and copy it manually
+s = input()
+q = int(input())
+n = len(s)
+
+prefix = [0]
+for i in range(n-1):
+    if s[i] == s[i+1]:
+        prefix.append(prefix[-1] + 1)
+    else:
+        prefix.append(prefix[-1])
+
+for _ in range(q):
+    l, r = map(int, input().split())
+    print(prefix[r-1] - prefix[l-1])
