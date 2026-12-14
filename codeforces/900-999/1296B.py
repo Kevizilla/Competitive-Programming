@@ -7,4 +7,18 @@
 // URL: https://codeforces.com/contest/1296/submission/1296
 // Solved on: 2026-12-14T05:28:19.789Z
 
-// source not captured automatically - open the submission page and copy it manually
+from collections import Counter
+
+t = int(input())
+
+for _ in range(t):
+    n = int(input())
+    remaining = n
+    ans = 0
+    while remaining >= 10:
+        x = remaining // 10
+        ans += 10 * x
+        remaining = remaining % 10 + x
+    ans += remaining
+
+    print(ans)
