@@ -7,4 +7,21 @@
 // URL: https://codeforces.com/contest/808/submission/808
 // Solved on: 2026-12-15T09:23:58.223Z
 
-// source not captured automatically - open the submission page and copy it manually
+from itertools import accumulate
+
+n, k = map(int, input().split())
+arr = list(map(int, input().split()))
+
+prefix = list(accumulate(arr, initial=0))
+
+l = 1
+r = k
+summ = 0
+
+while r <= n:
+    summ += prefix[r] - prefix[l-1]
+    l += 1
+    r += 1
+
+ans = summ / (n - k + 1)
+print(f"{ans:.6f}")
