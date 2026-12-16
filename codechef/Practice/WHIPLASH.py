@@ -3,7 +3,7 @@
 // Language: Python3​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/WHIPLASH
-// Solved on: 2026-12-16T15:48:28.326Z
+// Solved on: 2026-12-16T15:59:04.320Z
 
 t = int(input())
 
