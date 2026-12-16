@@ -3,6 +3,13 @@
 // Language: Python3​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/FIVESETS
-// Solved on: 2026-12-16T15:45:28.957Z
+// Solved on: 2026-12-16T15:48:36.585Z
 
-// source not captured automatically - open the solution page and copy it manually
+# cook your dish here
+n, s = map(int, input().split())
+
+x = 4 * n
+if s <= x:
+    print(0)
+else:
+    print(s-x)
