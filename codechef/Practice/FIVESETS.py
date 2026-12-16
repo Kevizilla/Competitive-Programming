@@ -3,6 +3,6 @@
 // Language: Python3​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/FIVESETS
-// Solved on: 2026-12-16T15:38:10.677Z
+// Solved on: 2026-12-16T15:45:28.957Z
 
-# cook your dish here
+// source not captured automatically - open the solution page and copy it manually
