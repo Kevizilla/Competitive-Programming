@@ -3,9 +3,7 @@
 // Language: Python3​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/WHIPLASH
-// Solved on: 2026-12-16T15:46:16.599Z
-
-from enum import Flag
+// Solved on: 2026-12-16T15:48:28.326Z
 
 t = int(input())
 
