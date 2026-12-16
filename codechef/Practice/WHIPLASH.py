@@ -3,10 +3,9 @@
 // Language: Python3​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/WHIPLASH
-// Solved on: 2026-12-16T15:59:04.320Z
+// Solved on: 2026-12-16T16:00:07.211Z
 
 t = int(input())
-
 
 for _ in range(t):
     n, s = map(int, input().split())
@@ -15,25 +14,24 @@ for _ in range(t):
     ans = 0
     work_done = 0
     time_worked = 0
-    not_possible = False
+    possible = True
 
-    for tm, r in zip(time, target):
-        r = r - work_done
-        tm = tm - time_worked
-        while r > tm and tm > 0:
-            r -= 3
-            ans += 5
-            work_done += 3
+    for tm, wk in zip(time, target):
+        tm -= time_worked
+        wk -= work_done
+        work_done += max(wk, tm)
+        time_worked += tm
+
+        while wk > tm and tm > 0:
+            wk -= 3
             tm -= 1
-            time_worked += 1
-        if not (tm == 0 and r > 0):
+            ans += 5
+        if not(tm == 0 and wk > 0):
             ans += tm
-            work_done += tm
-            time_worked += tm
         else:
-            not_possible = True
+            possible = False
             print(-1)
             break
-    if not not_possible:
-        ans += s - time[-1]
+    if possible:
+        ans += s-time[-1]
         print(ans)
