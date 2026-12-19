@@ -7,4 +7,6 @@
 // URL: https://codeforces.com/contest/705/submission/705
 // Solved on: 2026-12-19T15:52:03.803Z
 
-// source not captured automatically - open the submission page and copy it manually
+n = int(input())
+parts = ["I hate" if i % 2 == 0 else "I love" for i in range(n)]
+print(" that ".join(parts) + " it")
