@@ -4,21 +4,24 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/sort-colors/
-// Solved on: 2026-12-25T11:57:26.563Z
-
-from collections import Counter
-
+// Solved on: 2026-12-26T04:58:35.436Z
 
 class Solution:
     def sortColors(self, nums: list[int]) -> None:
         """
         Do not return anything, modify nums in-place instead.
         """
-        fq = Counter(nums)
+        l = 0
+        r = len(nums)-1
+        c = 0
 
-        for i in range(fq[0]):
-            nums[i] = 0
-        for i in range(fq[0], fq[0] + fq[1] ):
-            nums[i] = 1
-        for i in range(fq[1]+fq[0], fq[1] + fq[2]+fq[0]):
-            nums[i] = 2
+        while c <= r:
+            if nums[c] == 0:
+                nums[c], nums[l] = nums[l], nums[c]
+                c += 1
+                l += 1
+            elif nums[c] == 2:
+                nums[c], nums[r] = nums[r], nums[c]
+                r -= 1
+            else:
+                c += 1
