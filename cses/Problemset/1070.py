@@ -2,8 +2,8 @@
 // Platform: cses
 // Language: unknown
 // Verdict: ACCEPTED
-// URL: https://cses.fi/problemset/result/19713016/
-// Solved on: 2026-12-27T11:57:04.455Z
+// URL: https://cses.fi/problemset/result/19713022/
+// Solved on: 2026-12-27T11:58:03.639Z
 
 import sys
 
@@ -11,7 +11,7 @@ input = sys.stdin.readline
 
 def solve():
     n = int(input())
-    if n <= 4:
+    if 1 < n < 4:
         print("NO SOLUTION")
         return
 
