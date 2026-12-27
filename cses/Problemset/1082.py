@@ -3,7 +3,7 @@
 // Language: unknown
 // Verdict: ACCEPTED
 // URL: https://cses.fi/problemset/result/19680600/
-// Solved on: 2026-12-23T10:01:46.298Z
+// Solved on: 2026-12-27T15:27:45.604Z
 
 n = int(input())
 MOD = 10 ** 9 + 7
