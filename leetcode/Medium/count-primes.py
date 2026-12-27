@@ -4,15 +4,19 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/count-primes/
-// Solved on: 2026-12-27T15:45:31.280Z
+// Solved on: 2026-12-27T15:46:51.474Z
 
 class Solution:
     def countPrimes(self, n: int) -> int:
-        prime = set(range(2,n))
+        if n <= 2:
+            return 0
 
-        for i in range(2, int(n**.5 + 1)):
-            if i in prime:
-                for j in range(i ** 2,n, i):
-                    prime.discard(j)
+        prime = [True] * n
+        prime[0] = prime[1] = False
 
-        return len(prime)
+        for i in range(2, int(n**0.5) + 1):
+            if prime[i]:
+                for j in range(i*i, n, i):
+                    prime[j] = False
+
+        return sum(prime)
