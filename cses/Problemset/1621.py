@@ -2,23 +2,7 @@
 // Platform: cses
 // Language: unknown
 // Verdict: ACCEPTED
-// URL: https://cses.fi/problemset/result/19724379/
-// Solved on: 2026-12-28T17:44:32.137Z
+// URL: https://cses.fi/problemset/result/19724403/
+// Solved on: 2026-12-28T17:46:33.996Z
 
-import sys
-from itertools import accumulate
-from math import isqrt
-
-MOD = 10 ** 9 + 7
-input = sys.stdin.readline
-
-
-def solve():
-    n = int(input())
-    arr = set(map(int, input().split()))
-    print(len(arr))
-
-
-t = 1
-for _ in range(t):
-    solve()
+import sys def solve():    n = int(sys.stdin.readline())    arr = list(map(int, sys.stdin.readline().split()))     arr.sort()     ans = 1    for i in range(1, n):        if arr[i] != arr[i-1]:            ans += 1     print(ans) solve()
