@@ -2,8 +2,8 @@
 // Platform: cses
 // Language: unknown
 // Verdict: ACCEPTED
-// URL: https://cses.fi/problemset/result/19713033/
-// Solved on: 2026-12-27T15:16:51.296Z
+// URL: https://cses.fi/problemset/result/19713039/
+// Solved on: 2026-12-28T17:21:51.483Z
 
 import sys
 
@@ -15,7 +15,8 @@ def solve():
         print("NO SOLUTION")
         return
     if n == 4:
-        print("2 4 1 3 5 ")
+        print("2 4 1 3")
+        return
 
     l = (n + 1)//2 - 1
     r = (n + 1)//2 + 1
