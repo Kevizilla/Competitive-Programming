@@ -5,7 +5,7 @@
 // Language: Python3
 // Verdict: Accepted
 // URL: https://codeforces.com/problemset/problem/1006/C
-// Solved on: 2027-01-01T10:46:06.965Z
+// Solved on: 2027-01-01T10:46:21.574Z
 
 import sys
 from itertools import accumulate
