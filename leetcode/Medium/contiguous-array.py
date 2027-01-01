@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/contiguous-array/
-// Solved on: 2026-11-28T09:37:21.092Z
+// Solved on: 2027-01-01T11:05:00.880Z
 
 class Solution:
     def findMaxLength(self, nums: list[int]) -> int:
