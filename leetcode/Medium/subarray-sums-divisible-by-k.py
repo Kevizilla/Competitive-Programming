@@ -4,19 +4,20 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/subarray-sums-divisible-by-k/
-// Solved on: 2027-01-01T10:52:39.152Z
+// Solved on: 2027-01-01T11:04:03.064Z
 
 class Solution:
     def subarraysDivByK(self, nums: list[int], k: int) -> int:
-        fq = {0 : 1}
+        mods = [i%k for i in nums]
+
         ans = 0
+        fq = {0:1}
+
         prefix = 0
-        
-        for i in nums:
+        for i in mods:
             prefix += i
-            r = prefix % k
-            
-            ans += fq.get(r, 0)
-            
-            fq[r] = fq.get(r, 0) + 1
+            required = prefix % k
+            ans += fq.get(required, 0)
+            fq[required] = fq.get(required,0) + 1
+
         return ans
