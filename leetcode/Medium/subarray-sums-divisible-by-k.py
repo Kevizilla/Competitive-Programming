@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/subarray-sums-divisible-by-k/
-// Solved on: 2026-11-28T09:37:03.019Z
+// Solved on: 2027-01-01T10:52:39.152Z
 
 class Solution:
     def subarraysDivByK(self, nums: list[int], k: int) -> int:
